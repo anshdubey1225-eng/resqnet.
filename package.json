@@ -1,0 +1,16 @@
+{
+  "name": "resqnet",
+  "version": "1.0.0",
+  "description": "RESQNET Emergency Response Management System - Full-Stack Node.js, Express & MongoDB Atlas App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "mongoose": "^6.12.8"
+  }
+}
